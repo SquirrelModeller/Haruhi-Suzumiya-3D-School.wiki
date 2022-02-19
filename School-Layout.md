@@ -1,13 +1,13 @@
 # Blueprint
 
-Each Window, including the pillars) each has an estimated size of 4.8 meters as indicated on the blueprint[^1].
+Each Window, including the pillars) each has an estimated size of 4.8 meters as indicated on the blueprint[¹].
 ![Blueprint of Haruhi Highschool](https://user-images.githubusercontent.com/87671560/154804657-e9acda70-31c3-492c-9ad3-c8c35f33e978.png)
-_**Illustration 1**, The pixel width is incorrect in the blueprint. Needs correction. If the image is used for measuring, note that only the number 4.8 should be used for calculations_  
+_**Illustration 1**, The pixel width is incorrect in the blueprint. Needs correction. If the image is used for measuring, note that only the number 4.8 should be used for calculations_
 <br/>
 <br/>
 # Room locations
 
-[^1]: Testing
+[¹]: Testing.
 
 
 The rooms have been located using [this image](https://stat.ameba.jp/user_images/20180611/16/takashihara/b1/75/j/o1920108014209106871.jpg?caw=800), so the following map has been made which can be used for free
