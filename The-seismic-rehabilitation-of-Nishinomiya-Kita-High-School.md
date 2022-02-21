@@ -1,6 +1,6 @@
 Here is the listed sources and information about the damages and prevention made by the school against earthquakes, and how it relates to the visible preventions seen on the structures
 
-## Location
+# The hinge
 The “hinge”, located between window array 11 and 12 is located a term for the connection between the main building going through the school. This can be observed on the rooftop, where a metallic cover allows ease of passage, inside the school where the hallway ends, and on the walls of the school, where on the front a metallic cover is positioned, and the back a slit opening is made.
 
 
