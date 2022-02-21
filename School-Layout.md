@@ -1,6 +1,6 @@
 # Blueprint
 
-Each Window, including the pillars) each has an estimated size of 4.8 meters as indicated on the blueprint.
+Each Window, including the pillars) each has an estimated size of 4.8 meters as indicated on the blueprint.The school has 21 arrays of windows each 4.8m long to a total length of 100.8m. The 2 walls on each opposing site of the school are each 0.4m wide.  The “hinge”[¹] is 0.2m wide   resulting in the school having a total length of 101.8m.
 ![Blueprint of Haruhi Highschool](https://user-images.githubusercontent.com/87671560/154804657-e9acda70-31c3-492c-9ad3-c8c35f33e978.png)
 _**Illustration 1**, The pixel width is incorrect in the blueprint. Needs correction. If the image is used for measuring, note that only the number 4.8 should be used for calculations_
 <br/>
@@ -28,3 +28,6 @@ Stair 1 and 3, on illustration 3, are the stairs located inside the main buildin
 
 
 <img align="right" src="https://user-images.githubusercontent.com/87671560/154805637-0e747af9-9e06-48c6-9eea-80f42fada3af.png" width="200"/>These calculations were found by first pulling the height of the school off from Google Maps. Afterwards the number of steps were noted by cross-referencing between different shots in the documentary of Nishinomiya Kita High School, provided in the special edition of The Melancholy of Haruhi Suzumiya. Using the thicker parts of the railing as seen in illustration 4, the space between every step could be calculated. These measurements are assumed to be the absolute correct dimension of the school by the amount of different factors that have to match up before the steps would fit into the building. This applies for both stairs located inside the building, marked 1 and 3 on illustration 3.
+
+
+[¹]: https://github.com/SquirrelModeller/Haruhi-Suzumiya-3D-School/wiki/The-seismic-rehabilitation-of-Nishinomiya-Kita-High-School#the-hinge
