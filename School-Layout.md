@@ -24,10 +24,10 @@ The stair layout of Nishinomiya Kita High School consists of 3 stairs in the mai
 <br/>
 
 
-Stair 1 and 3, on illustration 3, are the stairs located inside the main building of the school. There are 20 estimated steps between each floor of the building, with each step being 18 centimeters high thereby adding up to the sum of 3.6 meters between each floor.
+Stair 1 and 2, on illustration 3, are the stairs located inside the main building of the school. There are 20 estimated steps between each floor of the building, with each step being 18 centimeters high, thereby adding up to the sum of 3.6 meters between each floor.
 
 
-<img align="right" src="https://user-images.githubusercontent.com/87671560/154805637-0e747af9-9e06-48c6-9eea-80f42fada3af.png" width="200"/>These calculations were found by first pulling the height of the school off from Google Maps. Afterwards the number of steps were noted by cross-referencing between different shots in the documentary of Nishinomiya Kita High School, provided in the special edition of The Melancholy of Haruhi Suzumiya. Using the thicker parts of the railing as seen in illustration 4, the space between every step could be calculated. These measurements are assumed to be the absolute correct dimension of the school by the amount of different factors that have to match up before the steps would fit into the building. This applies for both stairs located inside the building, marked 1 and 3 on illustration 3.
+<img align="right" src="https://user-images.githubusercontent.com/87671560/154805637-0e747af9-9e06-48c6-9eea-80f42fada3af.png" width="200"/>These calculations were found by first pulling the height of the school off from Google Maps. Afterwards the number of steps were noted by cross-referencing between different shots in the documentary of Nishinomiya Kita High School, provided in the special edition of The Melancholy of Haruhi Suzumiya. Using the thicker parts of the railing as seen in illustration 4, the space between every step could be calculated. These measurements are assumed to be the absolute correct dimension of the school by the amount of different factors that have to match up before the steps would fit into the building. This applies for both stairs located inside the building, marked 1 and 2 on illustration 3.
 
 
 [¹]: https://github.com/SquirrelModeller/Haruhi-Suzumiya-3D-School/wiki/The-seismic-rehabilitation-of-Nishinomiya-Kita-High-School#the-hinge
